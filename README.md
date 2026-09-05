@@ -1,8 +1,43 @@
 # Minimal Logo Design
 
-用于为新品牌创作原创、极简且具有识别度的 Logo 方向。它不会把所有项目套成同一种黑白建筑图标，而是根据品牌气质选择更合适的主导语言：定制字标、抽象几何、图形系统或趣味手绘形。
+**FANTASY / 梵想美学 · 社交内容与品牌**
 
-![56 个 Logo 测试总览](assets/logo-examples-25x25cm.jpg)
+围绕品牌理念选择定制字标、抽象几何或趣味手绘，建立一个能缩小、能单色成立的识别方向。
+
+**[快速开始](#start)** · **[下载与安装](#install)** · **[完整规则](SKILL.md)** · **[全部视觉 Skills](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/blob/main/docs/FANTASY-COLLECTION.md)**
+
+![Minimal Logo Design · 仓库视觉示例](assets/logo-examples-25x25cm.jpg)
+
+<a id="start"></a>
+
+## 一分钟开始
+
+| 你提供 | 这套 Skill 组织的交付 |
+| --- | --- |
+| 品牌名、行业、受众、关键词与应用场景 | Logo 概念方向、白底预览与按需延展探索 |
+
+```text
+用 $minimal-logo-design 为「浮光 AFTERLIGHT」摄影工作室做 3 个 Logo 方向。关键词是光、时间与观察，不要相机图标。核心标识保持简洁，先比较识别度。
+```
+
+**生成说明：** Skill 组织设计判断、提示词与执行流程；图片由当前环境中可用的图像工具生成或编辑。示例用于理解视觉方向，具体来源以本仓库记录为准，不能据此保证每次得到相同效果。
+
+<a id="install"></a>
+
+## 下载与安装
+
+**[下载当前分支 ZIP](https://github.com/dacnay816y62-hub/minimal-logo-design/archive/refs/heads/main.zip)** · **[阅读 Skill 规则](SKILL.md)**
+
+1. 下载并解压仓库。
+2. 将仓库根目录（包含 `SKILL.md`）放入当前助手支持的技能目录。
+3. 安装文件夹命名为 **`minimal-logo-design`**，确保入口是 `minimal-logo-design/SKILL.md`。
+4. 在支持技能调用的会话中使用 **`$minimal-logo-design`**。如果列表未刷新，新开一个任务。
+
+Codex CLI / IDE 的用户级目录是 `~/.agents/skills/`，项目级目录是 `.agents/skills/`；Windows 用户目录可写为 `%USERPROFILE%\.agents\skills\`。以 [OpenAI 官方安装说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) 为准。ChatGPT 与其他宿主请按各自的技能加载方式使用。
+
+仓库名与调用名可能不同，以上以 `SKILL.md` 中的名称为准。安装不包含图像服务、账户或生成额度；实际出图取决于你使用的环境。
+
+---
 
 ## 适合什么
 
@@ -12,15 +47,6 @@
 - 需要快速比较多个差异明显的 Logo 方向时
 
 不适用于复刻现有品牌、直接套用参考 Logo，或将现成字体当作最终商标。
-
-## 安装
-
-```bash
-git clone https://github.com/dacnay816y62-hub/minimal-logo-design.git \
-  ~/.codex/skills/minimal-logo-design
-```
-
-重新打开 Codex 后，可在对话中直接使用 `$minimal-logo-design`，也可直接描述 Logo 设计需求，由 Codex 自动选择该 Skill。
 
 ## 最小调用方式
 
@@ -119,3 +145,13 @@ minimal-logo-design/
 └── assets/
     └── logo-examples-25x25cm.jpg    # 56 个方向的白底示例总览
 ```
+
+## 交付范围
+
+当前示例与默认交付以图像概念稿为主。JPG / PNG 预览不等同于可编辑矢量文件；需要 SVG、印刷源文件或生产规范时，应另外明确制作与验证步骤。
+
+## FANTASY / 梵想美学
+
+**让想象先被看见。** 将视觉判断与创作流程整理成可以继续使用的方法。
+
+**[浏览全部视觉 Skills](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/blob/main/docs/FANTASY-COLLECTION.md)** · [FANTASY Minimal Magazine](https://github.com/dacnay816y62-hub/FANTASY-Minimal-Magazine) · [Culture Fragment Poster Engine](https://github.com/dacnay816y62-hub/culture-fragment-poster-engine)
