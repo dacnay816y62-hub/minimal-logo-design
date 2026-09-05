@@ -4,7 +4,7 @@
 
 围绕品牌理念选择定制字标、抽象几何或趣味手绘，建立一个能缩小、能单色成立的识别方向。
 
-**[快速开始](#start)** · **[下载与安装](#install)** · **[完整规则](SKILL.md)** · **[全部视觉 Skills](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/blob/main/docs/FANTASY-COLLECTION.md)**
+**[快速开始](#start)** · **[下载与安装](#install)** · **[完整规则](SKILL.md)** · **[全部视觉 Skills](https://github.com/dacnay816y62-hub?tab=repositories)**
 
 ![Minimal Logo Design · 仓库视觉示例](assets/logo-examples-25x25cm.jpg)
 
@@ -154,4 +154,4 @@ minimal-logo-design/
 
 **让想象先被看见。** 将视觉判断与创作流程整理成可以继续使用的方法。
 
-**[浏览全部视觉 Skills](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3/blob/main/docs/FANTASY-COLLECTION.md)** · [FANTASY Minimal Magazine](https://github.com/dacnay816y62-hub/FANTASY-Minimal-Magazine) · [Culture Fragment Poster Engine](https://github.com/dacnay816y62-hub/culture-fragment-poster-engine)
+**[浏览全部视觉 Skills](https://github.com/dacnay816y62-hub?tab=repositories)** · [FANTASY Minimal Magazine](https://github.com/dacnay816y62-hub/FANTASY-Minimal-Magazine) · [Culture Fragment Poster Engine](https://github.com/dacnay816y62-hub/culture-fragment-poster-engine)
